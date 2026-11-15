@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>KRYPTO · Drop 01</title>
-<meta name="description" content="KRYPTO Drop 01: sudaderas oversize con nuestro logo. Pide por WhatsApp.">
+<meta name="description" content="KRYPTO Drop 01: playeras de edición limitada, solo 6 piezas. Sudaderas muy pronto. Aparta por WhatsApp.">
 <meta property="og:title" content="KRYPTO · Drop 01">
 <meta property="og:description" content="Sudaderas oversize con nuestro logo. Pide por WhatsApp.">
 <meta property="og:image" content="https://arturoort349-alt.github.io/krypto/sudaderas/img/p09.jpg">
@@ -105,6 +105,39 @@ h2{font-family:var(--display);font-weight:900;font-size:clamp(34px,6.5vw,76px);l
 .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--panel2);border-radius:99px;padding:10px 16px;font-weight:700;font-size:14px;cursor:pointer;transition:transform .2s,background .2s,color .2s}
 .btn:hover{transform:translateY(-2px);background:var(--fg);color:var(--bg)}
 
+/* playeras + contador */
+.conta{display:flex;gap:10px;flex-wrap:wrap}
+.conta div{min-width:78px;text-align:center;background:rgba(12,12,14,.7);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:10px 8px;backdrop-filter:blur(6px)}
+.conta b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(26px,4vw,40px);line-height:1;background:var(--chromegrad);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums}
+.conta small{display:block;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.conta.pronto div{min-width:auto;padding:12px 18px}
+.hconta{margin-top:4px}
+.hconta .conta div{min-width:64px;padding:8px 6px}
+.hconta .conta b{font-size:clamp(20px,2.4vw,30px)}
+.pinfo{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:26px;padding:18px 20px;border:1px solid var(--line);border-radius:18px;background:radial-gradient(120% 140% at 0% 0%,rgba(255,255,255,.06),transparent 60%),var(--panel)}
+.pinfo .lim{display:grid;gap:8px}
+.pinfo .lim strong{font-family:var(--display);font-size:clamp(18px,2.4vw,24px)}
+.barras{display:flex;gap:5px}.barras i{width:26px;height:6px;border-radius:3px;background:linear-gradient(90deg,#d8d8de,#fff);box-shadow:0 0 8px rgba(255,255,255,.2)}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tcard{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .35s}
+.tcard:hover{transform:translateY(-6px);border-color:#46464d}
+.tcard .ph{background:#0c0c0e;overflow:hidden}
+.tcard .ph img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.tcard:hover .ph img{transform:scale(1.05)}
+.tcard .info{padding:14px;display:grid;gap:10px;align-content:start}
+.tcard h3{font-family:var(--display);font-weight:800;font-size:15px;margin:0;line-height:1.2}
+.tcard .meta{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+.tcard .meta b{color:var(--fg)}
+.tt{display:flex;gap:6px}
+.tt button{flex:1;background:none;border:1px solid var(--line);border-radius:9px;padding:7px 0;font-weight:700;font-size:12px;cursor:pointer}
+.tt button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.apartar{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:13px;color:#06210f;background:var(--wa);border-radius:99px;padding:11px 8px}
+.pronto-tag{position:absolute;right:12px;top:12px;font-size:11px;font-weight:800;letter-spacing:.14em;background:var(--fg);color:var(--bg);border-radius:99px;padding:5px 11px}
+.h2pronto{display:inline-block;vertical-align:middle;margin-left:12px;font-family:var(--body);font-size:13px;font-weight:800;letter-spacing:.2em;border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:6px 14px;color:var(--chrome)}
+@media (max-width:1100px){.tgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.tcard h3{font-size:17px}
+@media (max-width:700px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.conta div{min-width:64px}}
+
 /* pasos */
 .pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .paso{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
@@ -193,7 +226,7 @@ footer img{width:70px;mix-blend-mode:screen}
 <header class="bar" id="bar">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="KRYPTO inicio"><img src="img/logo.png" alt=""><b>KRYPTO</b></a>
-    <nav aria-label="Secciones"><a href="#coleccion">Colección</a><a href="#pedir">Cómo pedir</a></nav>
+    <nav aria-label="Secciones"><a href="#playeras">Playeras</a><a href="#coleccion">Sudaderas</a><a href="#pedir">Cómo pedir</a></nav>
     <button class="sel" id="selBtn" type="button">Mi selección <span class="c" id="selCount">0</span></button>
   </div>
 </header>
@@ -207,8 +240,9 @@ footer img{width:70px;mix-blend-mode:screen}
       <div class="htext">
         <span class="kick">Colección · Drop 01</span>
         <h1>Drop 01</h1>
-        <p>Sudaderas oversize</p>
-        <a class="cta" href="#coleccion">Ver colección ↓</a>
+        <p>Playeras · Edición limitada</p>
+        <div class="hconta"><div class="conta" data-conta></div></div>
+        <a class="cta" href="#playeras">Ver playeras ↓</a>
       </div>
     </div>
     <div class="escenas"><div class="wrap" id="escenas" role="group" aria-label="Cambiar fondo"></div></div>
@@ -216,9 +250,20 @@ footer img{width:70px;mix-blend-mode:screen}
 
   <div class="cinta" aria-hidden="true"><div id="cinta"></div></div>
 
+  <section id="playeras">
+    <div class="wrap">
+      <div class="shead rv"><h2>Playeras</h2><p class="sub">Diseño propio Krypto. Elige tu talla y apártala por WhatsApp con el 50% ($450).</p></div>
+      <div class="pinfo rv">
+        <div class="lim"><span class="lbl">Drop 01 · Edición limitada</span><strong>Solo 6 piezas · $899 c/u</strong><div class="barras" aria-label="6 piezas"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div><div class="lbl" style="margin-bottom:8px" data-conta-lbl>Sale muy pronto</div><div class="conta" data-conta></div></div>
+      </div>
+      <div class="tgrid" id="tgrid"></div>
+    </div>
+  </section>
+
   <section id="coleccion">
     <div class="wrap">
-      <div class="shead rv"><h2>Colección</h2><p class="sub">Toca una sudadera para ver su ficha, elegir talla y agregarla a tu selección.</p></div>
+      <div class="shead rv"><h2>Sudaderas <span class="h2pronto">PRONTO</span></h2><p class="sub">Vienen después de las playeras. Mira los diseños y pide que te avisemos en cuanto salgan.</p></div>
       <div class="filtros rv" id="filtros" role="group" aria-label="Filtrar por color"></div>
       <div class="grid" id="grid"></div>
     </div>
@@ -228,9 +273,9 @@ footer img{width:70px;mix-blend-mode:screen}
     <div class="wrap">
       <div class="shead rv"><h2>Cómo pedir</h2></div>
       <div class="pasos">
-        <div class="paso rv"><span>01</span><b>Elige tu sudadera</b><p>Abre la ficha, escoge tu talla y agrégala a tu selección. Puedes llevar varias.</p></div>
-        <div class="paso rv"><span>02</span><b>Manda tu pedido</b><p>Abre "Mi selección" y toca "Pedir por WhatsApp". El mensaje ya va escrito.</p></div>
-        <div class="paso rv"><span>03</span><b>Te confirmamos</b><p>Te respondemos con el precio, el pago y la entrega.</p></div>
+        <div class="paso rv"><span>01</span><b>Elige tu playera</b><p>Escoge el diseño y tu talla. Del Drop 01 solo hay 6 piezas.</p></div>
+        <div class="paso rv"><span>02</span><b>Apártala por WhatsApp</b><p>Toca "Apartar por WhatsApp": el mensaje ya va escrito. Se aparta con el 50% ($450).</p></div>
+        <div class="paso rv"><span>03</span><b>Te confirmamos</b><p>Te pasamos los datos de pago y acordamos la entrega: gratis en Puebla o envío a todo México.</p></div>
       </div>
     </div>
   </section>
@@ -239,8 +284,8 @@ footer img{width:70px;mix-blend-mode:screen}
     <video id="vBanda" muted loop playsinline preload="none" aria-hidden="true"></video>
     <div class="wrap rv">
       <h2>Hecho para la noche</h2>
-      <p>Logo cromado, pedrería, puff y bordado. Elige la tuya antes de que se acabe el Drop 01.</p>
-      <a class="cta" href="#coleccion">Elegir mi sudadera</a>
+      <p>Solo 6 playeras en el Drop 01. Aparta la tuya antes de que se acaben.</p>
+      <a class="cta" href="#playeras">Apartar mi playera</a>
     </div>
   </section>
 </main>
@@ -266,7 +311,7 @@ footer img{width:70px;mix-blend-mode:screen}
       <div class="lbl">Talla</div>
       <div class="tallas" id="fTallas" role="group" aria-label="Talla"></div>
       <div class="precio" id="fPrecio"></div>
-      <button class="add" id="fAdd" type="button">Agregar a mi selección</button>
+      <a class="add" id="fAvisa" target="_blank" rel="noopener" style="text-align:center;text-decoration:none">Avísame cuando salga</a>
       <div class="nav2"><button type="button" id="fPrev">‹ Anterior</button><button type="button" id="fNext">Siguiente ›</button></div>
     </div>
   </article>
@@ -301,7 +346,7 @@ const M=[
 ];
 const TALLAS=["S","M","L","XL"], PRECIO=null, WA="522223394256", V="?v=3";
 const pad=n=>String(n).padStart(2,"0");
-const precioTxt=()=>PRECIO?`$${PRECIO.toLocaleString("es-MX")} MXN`:"Precio por confirmar";
+const precioTxt=()=>"Disponible pronto";
 const img=i=>`img/p${pad(i+1)}.jpg${V}`;
 const movil=matchMedia("(max-width:700px)").matches;
 
@@ -337,17 +382,17 @@ if(matchMedia("(hover:hover)").matches&&!reduce){
 }
 
 /* cinta */
-const frase=`<span>KRYPTO</span><em>✦</em><span>DROP 01</span><em>✦</em><span>SUDADERAS OVERSIZE</span><em>✦</em><span>PUEBLA · MX</span><em>✦</em><span>PIDE POR WHATSAPP</span><em>✦</em>`;
+const frase=`<span>KRYPTO</span><em>✦</em><span>DROP 01</span><em>✦</em><span>PLAYERAS · SOLO 6 PIEZAS</span><em>✦</em><span>SUDADERAS PRONTO</span><em>✦</em><span>PUEBLA · MX</span><em>✦</em><span>PIDE POR WHATSAPP</span><em>✦</em>`;
 document.getElementById("cinta").innerHTML=frase.repeat(4);
 
 /* tarjetas */
 const grid=document.getElementById("grid");
 M.forEach(([n,c,f,b,t],i)=>{
   grid.insertAdjacentHTML("beforeend",`<article class="card rv" data-color="${c}" style="transition-delay:${(i%2)*90}ms">
-    <button class="ph" type="button" data-i="${i}" aria-label="Ver ficha de ${n}"><img src="${img(i)}" alt="${n}: frente y espalda" loading="lazy" width="1400" height="700"><span class="tag">${pad(i+1)}</span></button>
+    <button class="ph" type="button" data-i="${i}" aria-label="Ver ficha de ${n}"><img src="${img(i)}" alt="${n}: frente y espalda" loading="lazy" width="1400" height="700"><span class="pronto-tag">PRONTO</span><span class="tag">${pad(i+1)}</span></button>
     <div class="info"><div class="top"><span class="dot" style="background:${COLORES[c]}"></span>${c}</div>
       <h3>${n}</h3><div class="tec">${t.join(" + ")}</div>
-      <div class="row"><span class="precio">${precioTxt()}</span><button class="btn" type="button" data-i="${i}">Ver ficha →</button></div></div></article>`);
+      <div class="row"><span class="precio">${precioTxt()}</span><button class="btn" type="button" data-i="${i}">Ver diseño →</button></div></div></article>`);
 });
 
 /* filtros */
@@ -367,6 +412,7 @@ function abreFicha(i){
   document.getElementById("fNombre").textContent=n; document.getElementById("fFrente").textContent=f; document.getElementById("fEspalda").textContent=b;
   document.getElementById("fChips").innerHTML=t.map(x=>`<span class="chip">${x}</span>`).join("");
   document.getElementById("fPrecio").textContent=precioTxt();
+  document.getElementById("fAvisa").href=`https://wa.me/${WA}?text=${encodeURIComponent(`Hola KRYPTO, quiero que me avisen cuando salga la sudadera ${n} (${c}).`)}`;
   document.getElementById("fTallas").innerHTML=TALLAS.map(s=>`<button type="button" data-t="${s}" aria-pressed="${s===talla}">${s}</button>`).join("");
   modal.hidden=false; document.body.style.overflow="hidden";
   const fe=document.getElementById("ficha"); fe.style.animation="none"; void fe.offsetWidth; fe.style.animation="";
@@ -399,7 +445,7 @@ const drawer=document.getElementById("drawer"), dvelo=document.getElementById("d
 const abreSel=v=>{drawer.hidden=dvelo.hidden=!v; if(v) document.getElementById("dClose").focus();};
 document.getElementById("selBtn").onclick=()=>abreSel(true);
 document.getElementById("dClose").onclick=()=>abreSel(false); dvelo.onclick=()=>abreSel(false);
-document.getElementById("fAdd").onclick=e=>{
+if(document.getElementById("fAdd"))document.getElementById("fAdd").onclick=e=>{
   const ex=cart.find(x=>x.i===fi&&x.t===talla); ex?ex.q++:cart.push({i:fi,t:talla,q:1}); save(); pintaSel();
   const b=e.currentTarget; b.textContent="Agregada ✓"; b.classList.add("ok"); setTimeout(()=>{b.textContent="Agregar a mi selección";b.classList.remove("ok");},1400);
   const s=document.getElementById("selBtn"); s.classList.remove("bump"); void s.offsetWidth; s.classList.add("bump");
@@ -414,6 +460,34 @@ document.addEventListener("keydown",e=>{if(e.key!=="Escape") return; if(!modal.h
 document.addEventListener("keydown",e=>{if(modal.hidden) return; if(e.key==="ArrowRight") paso(1); if(e.key==="ArrowLeft") paso(-1);});
 pintaSel();
 
+/* ===== PLAYERAS DROP 01 ===== */
+/* Fecha y hora de salida (hora de Puebla). null = "Muy pronto". Ej: "2026-11-21T20:00:00-06:00" */
+const LANZAMIENTO=null;
+const TEES=[["Signature Blanca","Blanco","t01"],["Orbit Fig. 01","Blanco","t02"],["Orbit Mini","Blanco","t03"],["Vintage Star","Blanco","t04"],["Orbit Classic","Negro","t05"],["Ice","Negro","t06"]];
+const TT=["CH","M","G","EG"]; const tSel={};
+const tgrid=document.getElementById("tgrid");
+function waTee(i){const [n,c]=TEES[i];const s=tSel[i];return `https://wa.me/${WA}?text=${encodeURIComponent(`Hola KRYPTO, quiero apartar la playera ${n} (${c})${s?` en talla ${s}`:""} del Drop 01 ($899).`)}`;}
+TEES.forEach(([n,c,f],i)=>{
+  tgrid.insertAdjacentHTML("beforeend",`<article class="tcard rv" style="transition-delay:${i*70}ms">
+    <div class="ph"><img src="img/playeras/${f}.jpg" alt="Playera Krypto ${n}, frente y espalda" loading="lazy" width="900" height="1125"></div>
+    <div class="info"><h3>${n}</h3><div class="meta"><span>${c}</span><b>$899</b></div>
+      <div class="tt" role="group" aria-label="Talla de ${n}">${TT.map(s=>`<button type="button" data-ti="${i}" data-s="${s}" aria-pressed="false">${s}</button>`).join("")}</div>
+      <a class="apartar" data-wa="${i}" href="${waTee(i)}" target="_blank" rel="noopener">Apartar por WhatsApp</a></div></article>`);
+});
+tgrid.addEventListener("click",e=>{const b=e.target.closest("button[data-ti]"); if(!b) return; const i=+b.dataset.ti; tSel[i]=b.dataset.s;
+  tgrid.querySelectorAll(`button[data-ti="${i}"]`).forEach(x=>x.setAttribute("aria-pressed",x===b)); tgrid.querySelector(`a[data-wa="${i}"]`).href=waTee(i);});
+function pintaConta(){
+  const boxes=document.querySelectorAll("[data-conta]");
+  if(!LANZAMIENTO){boxes.forEach(b=>{b.classList.add("pronto");b.innerHTML='<div><b>Muy pronto</b><small>Drop 01</small></div>';});return false;}
+  let ms=new Date(LANZAMIENTO)-Date.now();
+  if(ms<=0){boxes.forEach(b=>{b.classList.add("pronto");b.innerHTML='<div><b>Ya salió</b><small>Aparta la tuya</small></div>';});document.querySelectorAll("[data-conta-lbl]").forEach(l=>l.textContent="Drop 01 disponible");return false;}
+  const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
+  boxes.forEach(b=>{b.classList.remove("pronto");b.innerHTML=[[d,"Días"],[h,"Horas"],[m,"Min"],[s,"Seg"]].map(([v,l])=>`<div><b>${pad(v)}</b><small>${l}</small></div>`).join("");});
+  document.querySelectorAll("[data-conta-lbl]").forEach(l=>l.textContent="Sale en");
+  return true;
+}
+if(pintaConta()){const tic=setInterval(()=>{if(!pintaConta())clearInterval(tic);},1000);}
+
 /* aparición al hacer scroll + video de la banda solo cuando se ve */
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});
 document.querySelectorAll(".rv").forEach(n=>io.observe(n));
@@ -423,6 +497,6 @@ if(!reduce) new IntersectionObserver(([en])=>{
   if(en.isIntersecting){ if(!vb.src){vb.poster="video/galaxia.jpg"; vb.src=`video/galaxia${movil?"-m":""}.mp4`;} vb.play().catch(()=>{}); } else vb.pause();
 },{threshold:.1}).observe(document.getElementById("banda"));
 </script>
-<script src="krypto-ia.js?v=1" defer></script>
+<script src="krypto-ia.js?v=3" defer></script>
 </body>
 </html>
