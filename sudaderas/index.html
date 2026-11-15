@@ -45,19 +45,19 @@ button{font:inherit;color:inherit}
 @keyframes bump{40%{transform:scale(1.14)}}
 
 /* portada con video */
-.hero{position:relative;min-height:min(100svh,920px);display:grid;align-items:end;overflow:hidden;isolation:isolate;background:#000 url(video/humo.jpg) center/cover}
+.hero{position:relative;min-height:min(100svh,920px);display:grid;align-items:center;overflow:hidden;isolation:isolate;background:#000 url(video/humo.jpg) center/cover}
 .hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:0;transition:opacity 1s ease}
 .hero video.on{opacity:1}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:
   linear-gradient(180deg,rgba(6,6,7,.55) 0%,rgba(6,6,7,0) 28%,rgba(6,6,7,.15) 60%,var(--bg) 100%),
   radial-gradient(ellipse at 30% 50%,rgba(0,0,0,0) 0%,rgba(0,0,0,.45) 75%)}
-.hero .wrap{width:100%;max-width:1400px;display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:24px;padding-top:110px;padding-bottom:40px}
-.logo3d{perspective:900px}
-.logo3d img{width:min(620px,100%);mix-blend-mode:screen;filter:drop-shadow(0 0 28px rgba(255,255,255,.18));transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;animation:float 7s ease-in-out infinite}
+.hero .wrap{width:100%;max-width:1320px;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:40px;padding-top:110px;padding-bottom:110px}
+.logo3d{perspective:900px;justify-self:center;align-self:center;display:grid;place-items:center;width:100%}
+.logo3d img{width:min(540px,100%);margin:0 auto;mix-blend-mode:screen;filter:drop-shadow(0 0 28px rgba(255,255,255,.18));transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;animation:float 7s ease-in-out infinite}
 @keyframes float{50%{translate:0 -12px}}
-.htext{justify-self:end;text-align:right;display:grid;gap:14px;justify-items:end}
+.htext{justify-self:start;text-align:left;display:grid;gap:14px;justify-items:start}
 .kick{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--chrome);border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:6px 14px}
-.htext h1{margin:0;font-family:"Pirata One","UnifrakturMaguntia",serif;font-weight:400;font-size:clamp(96px,17vw,270px);line-height:.82;letter-spacing:.01em;padding:0 .04em .06em;
+.htext h1{margin:0;font-family:"Pirata One","UnifrakturMaguntia",serif;font-weight:400;white-space:nowrap;font-size:clamp(96px,14vw,235px);line-height:.82;letter-spacing:.01em;padding:0 .04em .06em;
   background:var(--chromegrad);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 7s linear infinite;filter:drop-shadow(0 4px 18px rgba(0,0,0,.55))}
 @keyframes shine{to{background-position:-220% 0}}
 .htext p{margin:0;font-weight:600;font-size:clamp(14px,1.8vw,21px);letter-spacing:.34em;text-transform:uppercase;color:#dcdce2}
@@ -423,5 +423,6 @@ if(!reduce) new IntersectionObserver(([en])=>{
   if(en.isIntersecting){ if(!vb.src){vb.poster="video/galaxia.jpg"; vb.src=`video/galaxia${movil?"-m":""}.mp4`;} vb.play().catch(()=>{}); } else vb.pause();
 },{threshold:.1}).observe(document.getElementById("banda"));
 </script>
+<script src="krypto-ia.js?v=1" defer></script>
 </body>
 </html>
