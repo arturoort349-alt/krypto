@@ -77,7 +77,7 @@
     '<div class="kia-chips"></div>' +
     '<a class="kia-wa" target="_blank" rel="noopener">' + WAICON + '<span>Pedir por WhatsApp</span></a>' +
     '<form class="kia-form"><input type="text" maxlength="600" placeholder="Escribe tu pregunta…" aria-label="Tu mensaje" autocomplete="off"><button class="kia-send" type="submit" aria-label="Enviar">' + SEND + '</button></form>' +
-    '<div class="kia-legal">Asistente con IA de Krypto. Arturo confirma pedidos y pagos por WhatsApp.</div>';
+    '<div class="kia-legal">Asistente con IA de Krypto. El equipo de Krypto confirma pedidos y pagos por WhatsApp.</div>';
   document.body.appendChild(fab); document.body.appendChild(tease); document.body.appendChild(panel);
   var teased = false; try { teased = sessionStorage.getItem("kia-tease") === "1"; } catch (e) {}
   if (!teased) setTimeout(function () { if (panel.hidden) tease.hidden = false; }, 4500);
