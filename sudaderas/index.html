@@ -138,6 +138,30 @@ h2{font-family:var(--display);font-weight:900;font-size:clamp(34px,6.5vw,76px);l
 .tcard h3{font-size:17px}
 @media (max-width:700px){.tgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.conta div{min-width:64px}}
 
+
+/* confianza, talla, preguntas, lista de espera */
+.trust{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 26px}
+.trust div{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--panel);display:grid;gap:4px}
+.trust b{font-family:var(--display);font-size:14px}
+.trust span{font-size:13px;color:var(--muted)}
+.ayudat{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:26px;padding:20px;border:1px dashed rgba(255,255,255,.25);border-radius:18px}
+.ayudat b{font-family:var(--display);font-size:17px;display:block;margin-bottom:4px}
+.ayudat p{margin:0;color:var(--muted);max-width:60ch}
+.ayudat .btn{color:var(--fg);text-decoration:none}
+.medidas{width:100%;border-collapse:collapse;margin-top:14px;font-size:14px}
+.medidas th,.medidas td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:center}
+.medidas th{color:var(--muted);font-weight:600}
+.faq{display:grid;gap:10px;max-width:860px}
+.faq details{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:0 18px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--display);color:var(--muted);transition:transform .25s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 16px;color:#c9c9cf}
+.faq summary:focus-visible,.apartar:focus-visible,.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.espera{display:inline-block;margin-top:14px;color:#d5d5da;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:900px){.trust{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
 /* pasos */
 .pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 .paso{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
@@ -226,7 +250,7 @@ footer img{width:70px;mix-blend-mode:screen}
 <header class="bar" id="bar">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="KRYPTO inicio"><img src="img/logo.png" alt=""><b>KRYPTO</b></a>
-    <nav aria-label="Secciones"><a href="#playeras">Playeras</a><a href="#coleccion">Sudaderas</a><a href="#pedir">Cómo pedir</a></nav>
+    <nav aria-label="Secciones"><a href="#playeras">Playeras</a><a href="#coleccion">Sudaderas</a><a href="#pedir">Cómo pedir</a><a href="#preguntas">Preguntas</a></nav>
     <button class="sel" id="selBtn" type="button">Mi selección <span class="c" id="selCount">0</span></button>
   </div>
 </header>
@@ -257,7 +281,18 @@ footer img{width:70px;mix-blend-mode:screen}
         <div class="lim"><span class="lbl">Drop 01 · Edición limitada</span><strong>Solo 6 piezas · $899 c/u</strong><div class="barras" aria-label="6 piezas"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
         <div><div class="lbl" style="margin-bottom:8px" data-conta-lbl>Sale muy pronto</div><div class="conta" data-conta></div></div>
       </div>
+      <div class="trust rv">
+        <div><b>Diseño propio</b><span>Hecho por Krypto en Puebla</span></div>
+        <div><b>Entrega gratis en Puebla</b><span>En un punto que acordamos contigo</span></div>
+        <div><b>Envíos a todo México</b><span>Estafeta o DHL, 3 a 6 días hábiles</span></div>
+        <div><b>Te contestamos rápido</b><span>WhatsApp, lunes a sábado de 8:00 a 18:00</span></div>
+      </div>
       <div class="tgrid" id="tgrid"></div>
+      <div class="ayudat rv">
+        <div><b>¿No sabes qué talla pedir?</b><p>Mándanos tu estatura y cómo te queda una playera que ya tengas. Te decimos cuál te conviene antes de apartar.</p>
+          <div id="medidasBox" hidden></div></div>
+        <a class="btn" id="tallaWa" href="#" target="_blank" rel="noopener">Ayúdame con mi talla →</a>
+      </div>
     </div>
   </section>
 
@@ -280,12 +315,28 @@ footer img{width:70px;mix-blend-mode:screen}
     </div>
   </section>
 
+  <section id="preguntas">
+    <div class="wrap">
+      <div class="shead rv"><h2>Preguntas frecuentes</h2></div>
+      <div class="faq rv">
+        <details><summary>¿Cómo pago?</summary><p>Por transferencia o en efectivo. Si estás en Puebla, puedes pagar en efectivo el día que te la entregamos.</p></details>
+        <details><summary>¿Cómo aparto mi playera?</summary><p>Con el 50% ($450). Te la guardamos hasta una semana y liquidas el resto al recibirla.</p></details>
+        <details><summary>¿Cuánto cuesta el envío?</summary><p>En Puebla la entrega es gratis en un punto que acordamos. Al resto de México enviamos por Estafeta o DHL; el costo depende de tu código postal y te lo decimos antes de que pagues. Llega en 3 a 6 días hábiles.</p></details>
+        <details><summary>¿Qué tallas hay?</summary><p>CH, M, G y EG. Si tienes duda, escríbenos y te ayudamos a elegir.</p></details>
+        <details><summary>¿Puedo cambiarla?</summary><p>Por ser edición limitada no manejamos cambios. Por eso te ayudamos a elegir tu talla antes de apartar.</p></details>
+        <details><summary>¿Las fotos son de la playera real?</summary><p>Las imágenes de la página son simulaciones del diseño. Si quieres ver la pieza real, pídenos fotos por WhatsApp.</p></details>
+        <details><summary>¿Qué pasa si se acaban las 6 piezas?</summary><p>Anótate en la lista del Drop 02 y te avisamos antes que a nadie cuando salga.</p></details>
+      </div>
+    </div>
+  </section>
+
   <section class="banda" id="banda">
     <video id="vBanda" muted loop playsinline preload="none" aria-hidden="true"></video>
     <div class="wrap rv">
       <h2>Hecho para la noche</h2>
       <p>Solo 6 playeras en el Drop 01. Aparta la tuya antes de que se acaben.</p>
       <a class="cta" href="#playeras">Apartar mi playera</a>
+      <br><a class="espera" id="esperaWa" href="#" target="_blank" rel="noopener">¿Se acabaron? Anótate para el Drop 02</a>
     </div>
   </section>
 </main>
@@ -487,6 +538,17 @@ function pintaConta(){
   return true;
 }
 if(pintaConta()){const tic=setInterval(()=>{if(!pintaConta())clearInterval(tic);},1000);}
+
+
+/* ayuda de talla + lista de espera */
+/* Cuando Marva pase las medidas, llénalas aquí en cm y la tabla aparece sola. Ej: {CH:[50,70],M:[53,72],G:[56,74],EG:[59,76]} */
+const MEDIDAS=null;
+const waLink=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+document.getElementById("tallaWa").href=waLink("Hola KRYPTO, quiero que me ayuden con mi talla. Mido ___ cm y normalmente uso talla ___.");
+document.getElementById("esperaWa").href=waLink("Hola KRYPTO, quiero estar en la lista del Drop 02. Avísenme cuando salga.");
+if(MEDIDAS){const mb=document.getElementById("medidasBox");mb.hidden=false;
+  mb.innerHTML=`<div style="overflow-x:auto"><table class="medidas"><thead><tr><th>Talla</th>${TT.map(t=>`<th>${t}</th>`).join("")}</tr></thead><tbody>
+  <tr><td>Pecho (cm)</td>${TT.map(t=>`<td>${MEDIDAS[t]?.[0]??"-"}</td>`).join("")}</tr><tr><td>Largo (cm)</td>${TT.map(t=>`<td>${MEDIDAS[t]?.[1]??"-"}</td>`).join("")}</tr></tbody></table></div>`;}
 
 /* aparición al hacer scroll + video de la banda solo cuando se ve */
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});
