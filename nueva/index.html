@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KRYPTO · Drop 01 · Playeras edición limitada</title>
+<meta name="description" content="KRYPTO Drop 01: 8 diseños de playeras de diseño propio, hechas en Puebla. Edición limitada. Aparta la tuya por WhatsApp.">
+<meta property="og:title" content="KRYPTO · Drop 01">
+<meta property="og:description" content="8 diseños · Edición limitada · Hecho en Puebla">
+<meta property="og:image" content="img/tees/signature-b.jpg">
+<meta name="theme-color" content="#060607">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800;900&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#060607;--p1:#0f0f11;--p2:#17171a;--line:#24242a;--fg:#f2f2f4;--mut:#9a9aa3;--ch:#dcdce2;--wa:#5fd38a;--d:'Unbounded',system-ui,sans-serif;--b:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font-family:var(--b);font-size:16px;line-height:1.55;overflow-x:clip}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{position:relative}
+.chrome{background:linear-gradient(100deg,#7d7d84 0%,#fff 22%,#a7a7ae 42%,#fff 62%,#7d7d84 82%,#fff 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 6s linear infinite}
+@keyframes sheen{to{background-position:-220% 0}}
+.eb{font:600 11px var(--d);letter-spacing:.32em;text-transform:uppercase;color:var(--mut)}
+h1,h2,h3{font-family:var(--d);font-weight:900;line-height:.95;letter-spacing:-.01em}
+h2{font-size:clamp(38px,7vw,84px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font:700 14px var(--b);letter-spacing:.04em;border:0;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.btn.w{background:linear-gradient(180deg,#fff,#b8bcc4);color:#0a0a0c;box-shadow:0 10px 40px rgba(255,255,255,.12)}
+.btn.o{border:1px solid rgba(255,255,255,.25);color:var(--fg);background:rgba(255,255,255,.03)}
+.btn.g{background:var(--wa);color:#05210e}
+.btn::after{content:'';position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(120deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:shine 3.6s infinite}
+@keyframes shine{0%,60%{left:-70%}100%{left:140%}}
+.btn:hover{transform:translateY(-3px)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+/* intro */
+#intro{position:fixed;inset:0;z-index:200;background:#000;display:grid;place-items:center;transition:opacity .8s,visibility .8s}
+#intro.out{opacity:0;visibility:hidden}
+#intro img{width:150px;mix-blend-mode:screen;animation:pop 1.2s cubic-bezier(.2,1.4,.4,1) both}
+#intro .bar{width:150px;height:1px;background:#222;margin:18px auto 0;overflow:hidden}#intro .bar i{display:block;height:100%;background:#fff;animation:ld 1.3s forwards}
+@keyframes pop{from{opacity:0;transform:scale(.6) rotate(-40deg)}}@keyframes ld{from{width:0}to{width:100%}}
+/* top */
+.top{position:fixed;top:0;left:0;right:0;z-index:60;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+.top.s{background:rgba(6,6,7,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.top .in{display:flex;align-items:center;justify-content:space-between;padding:12px 20px;max-width:1240px;margin:auto}
+.brand{display:flex;align-items:center;gap:10px}.brand img{width:40px;mix-blend-mode:screen}.brand b{font:900 17px var(--d);letter-spacing:.08em}
+.top nav{display:flex;gap:26px;font-size:13px;color:var(--mut)}.top nav a:hover{color:#fff}
+.bag{position:relative;display:flex;align-items:center;gap:8px;border:1px solid var(--line);padding:9px 14px;border-radius:999px;font-weight:600;font-size:13px;background:rgba(255,255,255,.03)}
+.bag svg{width:17px;height:17px;fill:none;stroke:#fff;stroke-width:1.8}
+.bag em{font-style:normal;background:#fff;color:#000;border-radius:999px;min-width:20px;height:20px;display:grid;place-items:center;font-size:11px;font-weight:800}
+#prog{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,#888,#fff);z-index:70;width:0}
+/* hero */
+.hero{min-height:100svh;display:grid;align-items:center;overflow:hidden;padding:100px 0 50px}
+.stars{position:absolute;inset:0;pointer-events:none}
+.glow{position:absolute;width:900px;height:900px;left:50%;top:50%;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(220,225,240,.12),transparent 60%);pointer-events:none}
+.hg{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:30px;align-items:center}
+.hero h1{font-size:clamp(64px,11.5vw,168px);letter-spacing:-.03em}
+.hero h1 small{display:block;font-size:.2em;letter-spacing:.42em;font-weight:600;margin-bottom:18px;color:var(--mut)}
+.hero p{max-width:470px;color:#c8c8cf;font-size:18px;margin:22px 0 28px}
+.hero .bt{display:flex;gap:12px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.chips span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:12.5px;color:#cfcfd5;background:rgba(255,255,255,.02)}
+.stage{position:relative;aspect-ratio:4/5;perspective:1400px;cursor:grab;touch-action:pan-y}
+.spin{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+.spin img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:28px;backface-visibility:hidden;box-shadow:0 40px 100px rgba(0,0,0,.7)}
+.spin img.bk{transform:rotateY(180deg)}
+.ring{position:absolute;left:50%;top:50%;width:118%;height:34%;transform:translate(-50%,-50%) rotate(-14deg);border:1.5px solid rgba(255,255,255,.3);border-radius:50%;pointer-events:none;z-index:2}
+.ring::after{content:'✦';position:absolute;right:6%;top:-14px;font-size:26px;color:#fff;text-shadow:0 0 18px #fff}
+.flip-hint{position:absolute;left:50%;bottom:-36px;transform:translateX(-50%);font-size:12px;color:var(--mut);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}
+.dots{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;gap:6px;z-index:3}
+.dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35);transition:.3s}.dots i.on{width:22px;border-radius:9px;background:#fff}
+/* marquee */
+.mq{border-block:1px solid var(--line);overflow:hidden;white-space:nowrap;padding:16px 0;background:var(--p1)}
+.mq .t{display:inline-flex;gap:30px;animation:mq 30s linear infinite;font:800 22px var(--d);letter-spacing:.06em}
+.mq em{font-style:normal;color:var(--mut)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* stock */
+.stock{padding:90px 0 30px}
+.sbox{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center;border:1px solid var(--line);border-radius:28px;padding:30px;background:radial-gradient(120% 140% at 0% 0%,rgba(255,255,255,.06),transparent 60%),var(--p1)}
+.sbox h3{font-size:clamp(26px,3.6vw,40px)}.sbox p{color:var(--mut);margin-top:10px}
+.pieces{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin-top:16px}
+.pieces i{height:46px;border-radius:8px;background:linear-gradient(180deg,#fff,#9aa0a8);box-shadow:0 0 18px rgba(255,255,255,.15);transform-origin:bottom;animation:grow .6s backwards}
+.pieces i:nth-child(n+9){background:linear-gradient(180deg,#e9d6b0,#a8875a)}
+@keyframes grow{from{transform:scaleY(0)}}
+.sizes{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.sizes div{border:1px solid var(--line);border-radius:16px;padding:16px 10px;text-align:center;background:var(--p2)}
+.sizes b{display:block;font:900 26px var(--d)}.sizes small{color:var(--mut);font-size:12px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--mut)}.legend span::before{content:'';display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:linear-gradient(#fff,#9aa0a8)}.legend span.p::before{background:linear-gradient(#e9d6b0,#a8875a)}
+/* catálogo */
+.cat{padding:70px 0 100px}
+.chead{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{border:1px solid var(--line);background:transparent;border-radius:999px;padding:10px 16px;font-size:13px;font-weight:600;color:#cfcfd5;transition:.25s}
+.filters button.on,.filters button:hover{background:#fff;color:#000;border-color:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--p1);border:1px solid var(--line);border-radius:22px;overflow:hidden;cursor:pointer;transition:transform .35s,border-color .35s,box-shadow .35s;position:relative}
+.card:hover{transform:translateY(-6px);border-color:#3a3a42;box-shadow:0 30px 60px -30px rgba(255,255,255,.12)}
+.card .im{position:relative;aspect-ratio:4/5;overflow:hidden;background:#0b0b0d}
+.card .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform 1s}
+.card .im img.b{opacity:0}.card:hover .im img.b{opacity:1}.card:hover .im img{transform:scale(1.04)}
+.card .tg{position:absolute;top:12px;left:12px;z-index:2;font:700 10.5px var(--b);letter-spacing:.12em;text-transform:uppercase;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.18);padding:6px 10px;border-radius:999px}
+.card .tg.p{background:linear-gradient(90deg,#e9d6b0,#a8875a);color:#1a1206;border:0}
+.card .nm{position:absolute;top:12px;right:14px;z-index:2;font:900 30px var(--d);color:rgba(255,255,255,.18)}
+.card .tx{padding:16px 18px 18px}
+.card h3{font-size:16px;letter-spacing:.02em}
+.card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:8px;font-size:13px;color:var(--mut)}
+.card .meta b{color:#fff;font:800 15px var(--d)}
+.card .sz{display:flex;gap:4px;margin-top:10px}.card .sz span{font-size:11px;border:1px solid var(--line);border-radius:6px;padding:3px 7px;color:#cfcfd5}
+.card .sw{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1px solid #555}
+/* proceso */
+.proc{padding:100px 0;background:var(--p1);border-block:1px solid var(--line)}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.pc{border:1px solid var(--line);border-radius:24px;overflow:hidden;background:var(--bg)}
+.pc img{aspect-ratio:1;object-fit:cover;width:100%}
+.pc .tx{padding:20px}.pc h3{font-size:18px;margin-bottom:6px}.pc p{color:var(--mut);font-size:14.5px}
+/* pedir */
+.how{padding:100px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.st{border:1px solid var(--line);border-radius:22px;padding:24px;background:var(--p1)}
+.st b{font:900 40px var(--d);color:rgba(255,255,255,.2)}.st h3{font-size:17px;margin:10px 0 6px}.st p{color:var(--mut);font-size:14.5px}
+/* tallas */
+.tal{padding:0 0 100px}
+.tb{border:1px solid var(--line);border-radius:24px;overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+th,td{padding:14px 16px;text-align:center;border-bottom:1px solid var(--line)}th{font:700 12px var(--d);letter-spacing:.1em;color:var(--mut);background:var(--p1)}
+tr:last-child td{border:0}td:first-child{font:800 15px var(--d)}
+.tnote{color:var(--mut);font-size:13.5px;margin-top:12px}
+/* faq */
+.faq{padding:0 0 100px}
+details{border-bottom:1px solid var(--line);padding:20px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-weight:700;font-size:17px}
+summary::after{content:'+';font-size:24px;line-height:1;transition:transform .3s}details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--mut);margin-top:10px;max-width:760px}
+/* final */
+.final{padding:110px 0;text-align:center;overflow:hidden;border-top:1px solid var(--line)}
+.final h2{font-size:clamp(44px,9vw,110px)}
+.final p{color:var(--mut);margin:16px auto 28px;max-width:520px}
+footer{padding:40px 0 120px;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+footer .giant{font:900 22vw var(--d);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.12);margin-bottom:30px;white-space:nowrap}
+/* modal producto */
+.mod{position:fixed;inset:0;z-index:10001;background:rgba(0,0,0,.72);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:20px}
+.mod.on{display:flex;animation:fi .3s}@keyframes fi{from{opacity:0}}
+.mbox{width:min(1000px,100%);max-height:92vh;overflow:auto;background:var(--p1);border:1px solid var(--line);border-radius:28px;display:grid;grid-template-columns:1.05fr 1fr;animation:up .4s cubic-bezier(.2,.8,.2,1)}
+@keyframes up{from{transform:translateY(30px);opacity:0}}
+.gal{position:relative;background:#0b0b0d}
+.gal .main{aspect-ratio:4/5;overflow:hidden;position:relative}
+.gal .main img{width:100%;height:100%;object-fit:cover;transition:transform .2s}
+.gal .main.zoom{cursor:zoom-out}.gal .main img.z{transform:scale(2)}
+.thumbs{display:flex;gap:8px;padding:12px}
+.thumbs button{width:64px;height:76px;border-radius:12px;overflow:hidden;border:2px solid transparent;padding:0;background:#000}
+.thumbs button.on{border-color:#fff}.thumbs img{width:100%;height:100%;object-fit:cover}
+.info{padding:30px}
+.info .x{float:right;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;font-size:20px}
+.info h3{font-size:28px;margin:8px 0 6px}
+.info .pr{font:800 26px var(--d);margin:14px 0}
+.info .pr small{font:500 13px var(--b);color:var(--mut);margin-left:8px}
+.info p{color:#c8c8cf}
+.info .dt{margin:16px 0;display:grid;gap:8px;font-size:14px;color:var(--mut)}
+.info .dt span::before{content:'✦ ';color:#fff}
+.lbl{font:700 11px var(--d);letter-spacing:.2em;color:var(--mut);margin:18px 0 10px;text-transform:uppercase}
+.tallas{display:flex;gap:8px}
+.tallas button{flex:1;border:1px solid var(--line);background:transparent;border-radius:12px;padding:12px 0;font-weight:800}
+.tallas button[aria-pressed=true]{background:#fff;color:#000;border-color:#fff}
+.tallas button:disabled{opacity:.25;text-decoration:line-through;cursor:not-allowed}
+.info .act{display:grid;gap:10px;margin-top:20px}
+.qty{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--mut);margin-top:10px}
+/* carrito */
+.cart{position:fixed;top:0;right:0;bottom:0;z-index:10001;width:min(420px,100%);background:var(--p1);border-left:1px solid var(--line);transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.cart.on{transform:none}
+.cart .hd{display:flex;justify-content:space-between;align-items:center;padding:20px;border-bottom:1px solid var(--line)}
+.cart .hd b{font:800 16px var(--d)}
+.cart .bd{flex:1;overflow:auto;padding:16px 20px;display:grid;gap:12px;align-content:start}
+.ci{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:10px}
+.ci img{width:64px;height:78px;object-fit:cover;border-radius:10px}
+.ci b{font-size:14px}.ci small{display:block;color:var(--mut);font-size:12.5px}
+.ci button{border:0;background:transparent;color:var(--mut);font-size:18px}
+.cart .ft{padding:20px;border-top:1px solid var(--line);display:grid;gap:10px}
+.tot{display:flex;justify-content:space-between;font-weight:700}
+.empty{color:var(--mut);text-align:center;padding:40px 0}
+.toast{position:fixed;left:50%;bottom:110px;transform:translateX(-50%) translateY(20px);opacity:0;z-index:10002;background:#fff;color:#000;font-weight:700;padding:12px 20px;border-radius:999px;transition:.35s;pointer-events:none;font-size:14px}
+.toast.on{opacity:1;transform:translateX(-50%)}
+.wafab{position:fixed;left:18px;z-index:9000;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:54px;height:54px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.wafab svg{width:28px;height:28px;fill:#fff}
+.rv{opacity:0;transform:translateY(36px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.on{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+@media(max-width:900px){
+ .top nav{display:none}.hg{grid-template-columns:1fr}.stage{max-width:420px;margin:10px auto 40px;width:100%}
+ .sbox{grid-template-columns:1fr}.grid{grid-template-columns:1fr 1fr;gap:10px}.card .tx{padding:12px}.card h3{font-size:13.5px}.card .nm{font-size:22px}
+ .pg,.steps{grid-template-columns:1fr 1fr}.mbox{grid-template-columns:1fr}.info{padding:22px}
+}
+@media(max-width:520px){.pg,.steps{grid-template-columns:1fr}.pieces i{height:34px}th,td{padding:12px 8px;font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="intro"><div><img src="img/krypto-logo.png" alt="Krypto"><div class="bar"><i></i></div></div></div>
+<div id="prog"></div>
+<header class="top" id="top"><div class="in">
+  <a class="brand" href="#"><img src="img/krypto-logo.png" alt=""><b>KRYPTO</b></a>
+  <nav><a href="#catalogo">Playeras</a><a href="#hecho">Hecho en Puebla</a><a href="#pedir">Cómo pedir</a><a href="#tallas">Tallas</a><a href="#preguntas">Preguntas</a></nav>
+  <button class="bag" id="bagBtn" aria-label="Ver mi pedido"><svg viewBox="0 0 24 24"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>Pedido <em id="bagN">0</em></button>
+</div></header>
+
+<section class="hero">
+  <canvas class="stars" id="stars"></canvas><div class="glow"></div>
+  <div class="wrap hg">
+    <div>
+      <h1><small class="rv">DROP 01 · EDICIÓN LIMITADA</small><span class="chrome">KRYPTO</span></h1>
+      <p class="rv d1">8 diseños de playeras hechos por nosotros, bordados en Puebla. Pocas piezas por talla: cuando se acaban, no se repiten.</p>
+      <div class="bt rv d2"><a class="btn w" href="#catalogo">Ver las 8 playeras</a><a class="btn o" href="#pedir">Cómo apartar</a></div>
+      <div class="chips rv d3"><span>✦ Diseño propio</span><span>✦ Bordado</span><span>✦ Parche 3D de felpa</span><span>✦ Puebla · MX</span></div>
+    </div>
+    <div class="stage rv d1" id="stage">
+      <div class="spin" id="spin"><img id="hf" src="img/tees/signature-f.jpg" alt="Playera Krypto frente"><img class="bk" id="hb" src="img/tees/signature-b.jpg" alt="Playera Krypto espalda"></div>
+      <div class="ring"></div>
+      <div class="dots" id="hdots"></div>
+      <div class="flip-hint">Toca para ver la espalda ↻</div>
+    </div>
+  </div>
+</section>
+
+<div class="mq"><div class="t" id="mqt"><span>DROP 01</span><em>✦</em><span>8 DISEÑOS</span><em>✦</em><span>HECHO EN PUEBLA</span><em>✦</em><span>BORDADO</span><em>✦</em><span>PARCHE 3D</span><em>✦</em><span>EDICIÓN LIMITADA</span><em>✦</em></div></div>
+
+<section class="stock"><div class="wrap">
+  <div class="sbox rv">
+    <div>
+      <div class="eb">Disponibles en el Drop 01</div>
+      <h3><span class="chrome">10 piezas</span> en total</h3>
+      <p>8 con bordado (2 por talla) y 2 con parche 3D de felpa al frente, talla S. Cuando se agota una talla, se agota.</p>
+      <div class="pieces" aria-hidden="true"><i></i><i style="animation-delay:.05s"></i><i style="animation-delay:.1s"></i><i style="animation-delay:.15s"></i><i style="animation-delay:.2s"></i><i style="animation-delay:.25s"></i><i style="animation-delay:.3s"></i><i style="animation-delay:.35s"></i><i style="animation-delay:.4s"></i><i style="animation-delay:.45s"></i></div>
+      <div class="legend"><span>Bordado</span><span class="p">Parche 3D de felpa</span></div>
+    </div>
+    <div class="sizes">
+      <div><b>S</b><small>2 + 2 parche</small></div><div><b>M</b><small>2 piezas</small></div><div><b>L</b><small>2 piezas</small></div><div><b>XL</b><small>2 piezas</small></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="cat" id="catalogo"><div class="wrap">
+  <div class="chead">
+    <div><div class="eb rv">Colección</div><h2 class="rv d1">Las <span class="chrome">8</span></h2></div>
+    <div class="filters rv" id="filters"><button class="on" data-f="all">Todas</button><button data-f="blanca">Blancas</button><button data-f="negra">Negras</button><button data-f="3d">Parche 3D</button></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="proc" id="hecho"><div class="wrap">
+  <div class="eb rv">Detalles</div>
+  <h2 class="rv d1">Hecho en <span class="chrome">Puebla</span></h2>
+  <div class="pg">
+    <div class="pc rv"><img src="img/tees/k-estrella-m.jpg" alt="Parche de felpa K"><div class="tx"><h3>Parche 3D de felpa</h3><p>La K Estrella y la Órbita 3D llevan parche de felpa al frente: se siente en relieve, como de chamarra universitaria.</p></div></div>
+    <div class="pc rv d1"><img src="img/tees/orbita-3d-m.jpg" alt="Detalle estrella"><div class="tx"><h3>Bordado con detalle</h3><p>Logos bordados en el pecho y estampado en la espalda, pensado para durar lavada tras lavada.</p></div></div>
+    <div class="pc rv d2"><img src="img/tees/orbit-classic-b.jpg" alt="Espalda Orbit Classic"><div class="tx"><h3>Diseño propio</h3><p>Cada diseño lo hicimos nosotros: la estrella, la órbita y el logo cromado son 100% Krypto.</p></div></div>
+  </div>
+</div></section>
+
+<section class="how" id="pedir"><div class="wrap">
+  <div class="eb rv">Cómo pedir</div>
+  <h2 class="rv d1">Así de <span class="chrome">fácil</span></h2>
+  <div class="steps">
+    <div class="st rv"><b>01</b><h3>Elige</h3><p>Escoge tu diseño y tu talla. Puedes agregar varias a tu pedido.</p></div>
+    <div class="st rv d1"><b>02</b><h3>Manda tu pedido</h3><p>Tu pedido nos llega armado por WhatsApp con diseño y talla.</p></div>
+    <div class="st rv d2"><b>03</b><h3>Aparta con 50%</h3><p>Te apartamos tu pieza con la mitad y liquidas al recibirla.</p></div>
+    <div class="st rv d3"><b>04</b><h3>Recíbela</h3><p>Entrega en Puebla o envío. Te avisamos en cuanto esté lista.</p></div>
+  </div>
+</div></section>
+
+<section class="tal" id="tallas"><div class="wrap">
+  <div class="eb rv">Guía de tallas</div><br>
+  <div class="tb rv"><table>
+    <tr><th>Talla</th><th>Te queda si mides</th><th>Corte</th></tr>
+    <tr><td>S</td><td>1.55 – 1.68 m</td><td>Ajustado a regular</td></tr>
+    <tr><td>M</td><td>1.65 – 1.75 m</td><td>Regular</td></tr>
+    <tr><td>L</td><td>1.72 – 1.82 m</td><td>Regular a holgado</td></tr>
+    <tr><td>XL</td><td>1.80 m o más</td><td>Holgado</td></tr>
+  </table></div>
+  <p class="tnote">Es una guía aproximada. Si tienes duda, pregúntale a Krypto IA o mándanos tu estatura por WhatsApp y te decimos cuál te conviene.</p>
+</div></section>
+
+<section class="faq" id="preguntas"><div class="wrap">
+  <div class="eb rv">Preguntas frecuentes</div><br>
+  <details class="rv"><summary>¿Cuánto cuesta cada playera?</summary><p id="faqPrice"></p></details>
+  <details class="rv"><summary>¿Cómo aparto la mía?</summary><p>Con el 50% del precio. Te la guardamos y liquidas el resto al recibirla.</p></details>
+  <details class="rv"><summary>¿Qué tallas hay?</summary><p>S, M, L y XL en los diseños con bordado (2 piezas por talla en todo el drop). Las de parche 3D de felpa vienen en talla S.</p></details>
+  <details class="rv"><summary>¿Hacen envíos?</summary><p>Sí. En Puebla entregamos en punto acordado y al resto de México enviamos por paquetería. Escríbenos para cotizar tu envío.</p></details>
+  <details class="rv"><summary>¿Las fotos son de la playera real?</summary><p>Las imágenes son simulaciones del diseño final. Si quieres ver la pieza real, pídenos fotos por WhatsApp.</p></details>
+  <details class="rv"><summary>¿Habrá más diseños?</summary><p>Sí, el Drop 02 viene después. Cada drop es limitado y no se repite.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap">
+  <h2 class="rv"><span class="chrome">No orbitamos</span><br>a nadie.</h2>
+  <p class="rv d1">10 piezas. 8 diseños. Una sola vez. Aparta la tuya antes de que se acaben.</p>
+  <a class="btn w rv d2" href="#catalogo">Apartar mi playera</a>
+</div></section>
+
+<footer><div class="giant">KRYPTO</div><p>KRYPTO · Puebla, México · Drop 01</p><p style="margin-top:6px">Página hecha por Azteca Studio</p></footer>
+
+<a class="wafab" id="wafab" href="#" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6a10.6 10.6 0 0 1-5.4-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5 1-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.3z"/></svg></a>
+
+<div class="mod" id="mod" role="dialog" aria-modal="true" aria-label="Detalle de la playera"><div class="mbox">
+  <div class="gal"><div class="main" id="gmain"><img id="gimg" src="" alt=""></div><div class="thumbs" id="gth"></div></div>
+  <div class="info">
+    <button class="x" id="mx" aria-label="Cerrar">×</button>
+    <div class="eb" id="mtag"></div><h3 id="mname"></h3>
+    <div class="pr" id="mprice"></div>
+    <p id="mdesc"></p>
+    <div class="dt" id="mdt"></div>
+    <div class="lbl">Talla</div><div class="tallas" id="mtal"></div>
+    <div class="qty" id="mstock"></div>
+    <div class="act"><button class="btn w" id="madd">Agregar a mi pedido</button><a class="btn g" id="mwa" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Apartar por WhatsApp</a></div>
+  </div>
+</div></div>
+
+<aside class="cart" id="cart" aria-label="Mi pedido">
+  <div class="hd"><b>Mi pedido</b><button class="bag" id="cx" style="padding:8px 12px">Cerrar ×</button></div>
+  <div class="bd" id="cbd"></div>
+  <div class="ft"><div class="tot"><span>Total</span><span id="ctot">$0</span></div><a class="btn g" id="cwa" target="_blank" rel="noopener" href="#"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar pedido por WhatsApp</a><small style="color:var(--mut);text-align:center">Apartas con el 50% y liquidas al recibir.</small></div>
+</aside>
+<div class="toast" id="toast">Agregada a tu pedido ✦</div>
+
+<script>
+/* ====== CONFIGURACIÓN (cámbiala aquí) ====== */
+const PRECIO = 899;                 // precio por playera
+const WA = "522223394256";          // WhatsApp de Krypto
+const TALLAS_BORDADO = ["S","M","L","XL"];
+const P = [
+ {id:"signature",    n:"Krypto Signature", c:"blanca", t:"Bordado",      d:"El logo Krypto en el pecho y en la espalda el diseño completo de la marca: KRYPTO® · EST. 2026 · PUEBLA MX.", det:["Playera blanca","Logo bordado al frente","Estampado grande en la espalda"]},
+ {id:"orbit-fig",    n:"Orbit Fig. 01",    c:"blanca", t:"Bordado",      d:"Estrella al frente y en la espalda la órbita sobre una cuadrícula tipo plano técnico.", det:["Playera blanca","Estrella bordada al frente","Espalda estilo plano"]},
+ {id:"orbit-mini",   n:"Orbit Mini",       c:"blanca", t:"Bordado",      d:"La órbita Krypto en chiquito al frente y grande en la espalda. Limpia y fácil de combinar.", det:["Playera blanca","Órbita bordada al frente","Órbita grande atrás"]},
+ {id:"vintage-star", n:"Vintage Star",     c:"blanca", t:"Bordado",      d:"Estrella con destellos al frente y la órbita con KRYPTO en letra a mano en la espalda.", det:["Playera blanca","Estrellas al frente","Estilo vintage atrás"]},
+ {id:"ice",          n:"Ice",              c:"negra",  t:"Pedrería",     d:"Negra con el logo en pedrería: brilla con la luz, perfecta para salir de noche.", det:["Playera negra","Logo chico en pedrería al frente","Logo grande en pedrería atrás"]},
+ {id:"orbit-classic",n:"Orbit Classic",    c:"negra",  t:"Bordado",      d:"Estrella chica al frente y el logo blanco grande en la espalda con EST. 2026 · PUEBLA MX.", det:["Playera negra","Estrella bordada","Logo blanco atrás"]},
+ {id:"k-estrella",   n:"K Estrella",       c:"blanca", t:"Parche 3D",    d:"La K gótica con estrella en parche de felpa al frente. Atrás: Krypt con Saturno como la O.", det:["Playera blanca","Parche 3D de felpa","Solo talla S"], s3d:true},
+ {id:"orbita-3d",    n:"Órbita 3D",        c:"negra",  t:"Parche 3D",    d:"Estrella de felpa marfil con anillo bordado plateado al frente y Saturno con KRYPTO en la espalda.", det:["Playera negra","Parche 3D de felpa","Solo talla S"], s3d:true},
+];
+/* ========================================== */
+const $=id=>document.getElementById(id);const money=n=>'$'+n.toLocaleString('es-MX');
+const wa=t=>'https://wa.me/'+WA+'?text='+encodeURIComponent(t);
+$('wafab').href=wa('¡Hola Krypto! Quiero información de las playeras del Drop 01 ✦');
+$('faqPrice').textContent=`Cada playera cuesta ${money(PRECIO)}. Apartas con el 50% (${money(Math.ceil(PRECIO/2))}) y liquidas al recibirla.`;
+addEventListener('load',()=>setTimeout(()=>$('intro').classList.add('out'),1100));setTimeout(()=>$('intro').classList.add('out'),3200);
+$('mqt').innerHTML+=$('mqt').innerHTML;
+addEventListener('scroll',()=>{$('top').classList.toggle('s',scrollY>40);$('prog').style.width=scrollY/(document.documentElement.scrollHeight-innerHeight)*100+'%'},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+const watch=()=>document.querySelectorAll('.rv:not(.on)').forEach(e=>io.observe(e));watch();
+// estrellas
+(()=>{const c=$('stars'),x=c.getContext('2d');let W,H,S=[];function rs(){W=c.width=c.offsetWidth*devicePixelRatio;H=c.height=c.offsetHeight*devicePixelRatio;S=Array.from({length:140},()=>[Math.random()*W,Math.random()*H,Math.random()*1.4+.3,Math.random()*6])}rs();addEventListener('resize',rs);
+ (function d(t){x.clearRect(0,0,W,H);for(const s of S){const a=.35+.35*Math.sin(t/900+s[3]);x.fillStyle=`rgba(255,255,255,${a})`;x.beginPath();x.arc(s[0],s[1],s[2]*devicePixelRatio,0,7);x.fill();s[1]-=.04;if(s[1]<0)s[1]=H}requestAnimationFrame(d)})(0)})();
+// hero: gira entre diseños y voltea frente/espalda
+let hi=0,flip=false;const HS=['signature','ice','k-estrella','orbit-classic','orbita-3d','vintage-star'];
+$('hdots').innerHTML=HS.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
+function heroSet(i){hi=i;$('hf').src=`img/tees/${HS[i]}-f.jpg`;$('hb').src=`img/tees/${HS[i]}-b.jpg`;[...$('hdots').children].forEach((d,k)=>d.classList.toggle('on',k===i))}
+function heroFlip(){flip=!flip;$('spin').style.transform=`rotateY(${flip?180:0}deg)`}
+$('stage').addEventListener('click',heroFlip);
+let sx=null;$('stage').addEventListener('pointerdown',e=>sx=e.clientX);$('stage').addEventListener('pointermove',e=>{if(sx!==null){$('spin').style.transform=`rotateY(${(flip?180:0)+(e.clientX-sx)*.4}deg)`}});addEventListener('pointerup',e=>{if(sx!==null){const dx=e.clientX-sx;sx=null;if(Math.abs(dx)>40){flip=dx<0?!flip:!flip}$('spin').style.transform=`rotateY(${flip?180:0}deg)`}});
+setInterval(()=>{if(document.hidden)return;if(flip){heroFlip();setTimeout(()=>heroSet((hi+1)%HS.length),450)}else heroFlip()},3200);
+// catálogo
+const tallasDe=p=>p.s3d?["S"]:TALLAS_BORDADO;
+function render(f='all'){const L=P.filter(p=>f==='all'||(f==='3d'?p.s3d:p.c===f));
+ $('grid').innerHTML=L.map(p=>{const i=P.indexOf(p);return `<article class="card rv" data-i="${i}" tabindex="0" aria-label="${p.n}"><div class="im"><span class="tg ${p.s3d?'p':''}">${p.t}</span><span class="nm">0${i+1}</span><img src="img/tees/${p.id}-f.jpg" alt="${p.n} frente" loading="lazy"><img class="b" src="img/tees/${p.id}-b.jpg" alt="${p.n} espalda" loading="lazy"></div><div class="tx"><h3>${p.n}</h3><div class="meta"><span><i class="sw" style="background:${p.c==='negra'?'#111':'#f4f4f4'}"></i>${p.c[0].toUpperCase()+p.c.slice(1)}</span><b>${money(PRECIO)}</b></div><div class="sz">${tallasDe(p).map(s=>`<span>${s}</span>`).join('')}</div></div></article>`}).join('');watch()}
+render();
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...$('filters').children].forEach(x=>x.classList.toggle('on',x===b));render(b.dataset.f)});
+// modal
+let cur=null,talla=null;
+function openP(i){cur=P[i];talla=null;const p=cur;$('mtag').textContent=`0${i+1} · ${p.c} · ${p.t}`;$('mname').textContent=p.n;$('mprice').innerHTML=`${money(PRECIO)}<small>Aparta con ${money(Math.ceil(PRECIO/2))}</small>`;$('mdesc').textContent=p.d;$('mdt').innerHTML=p.det.map(x=>`<span>${x}</span>`).join('');
+ const imgs=[`${p.id}-f`,`${p.id}-b`].concat(p.s3d?[`${p.id}-m`]:[]);$('gth').innerHTML=imgs.map((s,k)=>`<button class="${k?'':'on'}" data-s="${s}"><img src="img/tees/${s}.jpg" alt=""></button>`).join('');$('gimg').src=`img/tees/${imgs[0]}.jpg`;$('gimg').alt=p.n;
+ $('mtal').innerHTML=TALLAS_BORDADO.map(s=>`<button type="button" data-t="${s}" aria-pressed="false" ${tallasDe(p).includes(s)?'':'disabled'}>${s}</button>`).join('');
+ if(p.s3d){talla='S';$('mtal').querySelector('[data-t=S]').setAttribute('aria-pressed','true')}
+ $('mstock').textContent=p.s3d?'Edición especial: solo 2 piezas con parche 3D en todo el drop (talla S).':'Pocas piezas: 2 por talla en todo el drop.';
+ updWA();$('mod').classList.add('on');document.body.style.overflow='hidden'}
+function closeP(){$('mod').classList.remove('on');document.body.style.overflow=''}
+function updWA(){$('mwa').href=wa(`¡Hola Krypto! ✦ Quiero apartar la playera ${cur.n} (${cur.c})${talla?' en talla '+talla:''} — ${money(PRECIO)}. ¿Me ayudan con el apartado?`)}
+$('grid').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openP(+c.dataset.i)});
+$('grid').addEventListener('keydown',e=>{if(e.key==='Enter'){const c=e.target.closest('.card');if(c)openP(+c.dataset.i)}});
+$('gth').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...$('gth').children].forEach(x=>x.classList.toggle('on',x===b));$('gimg').src=`img/tees/${b.dataset.s}.jpg`});
+$('gmain').addEventListener('click',()=>{$('gimg').classList.toggle('z');$('gmain').classList.toggle('zoom')});
+$('gmain').addEventListener('pointermove',e=>{if(!$('gimg').classList.contains('z'))return;const r=$('gmain').getBoundingClientRect();$('gimg').style.transformOrigin=`${(e.clientX-r.left)/r.width*100}% ${(e.clientY-r.top)/r.height*100}%`});
+$('mtal').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;talla=b.dataset.t;[...$('mtal').children].forEach(x=>x.setAttribute('aria-pressed',x===b));updWA()});
+$('mx').onclick=closeP;$('mod').addEventListener('click',e=>{if(e.target===$('mod'))closeP()});addEventListener('keydown',e=>{if(e.key==='Escape'){closeP();$('cart').classList.remove('on')}});
+// pedido (carrito)
+let cart=[];try{cart=JSON.parse(localStorage.getItem('krypto-cart')||'[]')}catch(e){}
+function saveC(){try{localStorage.setItem('krypto-cart',JSON.stringify(cart))}catch(e){}}
+function drawC(){$('bagN').textContent=cart.length;$('ctot').textContent=money(cart.length*PRECIO);
+ $('cbd').innerHTML=cart.length?cart.map((c,k)=>{const p=P.find(x=>x.id===c.id);return `<div class="ci"><img src="img/tees/${p.id}-f.jpg" alt=""><div><b>${p.n}</b><small>${p.c} · talla ${c.t} · ${money(PRECIO)}</small></div><button data-k="${k}" aria-label="Quitar">×</button></div>`}).join(''):'<div class="empty">Tu pedido está vacío.<br>Elige una playera ✦</div>';
+ const txt=cart.map((c,k)=>{const p=P.find(x=>x.id===c.id);return `${k+1}. ${p.n} (${p.c}) · Talla ${c.t}`}).join('\n');
+ $('cwa').href=wa(`¡Hola Krypto! ✦ Quiero apartar este pedido del Drop 01:\n${txt}\nTotal: ${money(cart.length*PRECIO)} (aparto con ${money(Math.ceil(cart.length*PRECIO/2))})`);$('cwa').style.opacity=cart.length?1:.4;$('cwa').style.pointerEvents=cart.length?'auto':'none'}
+drawC();
+$('madd').onclick=()=>{if(!talla){$('mstock').textContent='Elige tu talla primero ✦';$('mtal').animate([{transform:'translateX(-6px)'},{transform:'translateX(6px)'},{transform:'none'}],{duration:300});return}cart.push({id:cur.id,t:talla});saveC();drawC();closeP();$('toast').classList.add('on');setTimeout(()=>$('toast').classList.remove('on'),1800)};
+$('cbd').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cart.splice(+b.dataset.k,1);saveC();drawC()});
+$('bagBtn').onclick=()=>$('cart').classList.add('on');$('cx').onclick=()=>$('cart').classList.remove('on');
+</script>
+<script src="krypto-ia.js?v=4" defer></script>
+</body>
+</html>
