@@ -276,9 +276,9 @@ footer img{width:70px;mix-blend-mode:screen}
 
   <section id="playeras">
     <div class="wrap">
-      <div class="shead rv"><h2>Playeras</h2><p class="sub">Diseño propio Krypto. Elige tu talla y apártala por WhatsApp con el 50% ($450).</p></div>
+      <div class="shead rv"><h2>Playeras</h2><p class="sub">Diseño propio Krypto. Elige tu talla y apártala por WhatsApp con el 50% ($250).</p></div>
       <div class="pinfo rv">
-        <div class="lim"><span class="lbl">Drop 01 · Edición limitada</span><strong>Solo 6 piezas · $899 c/u</strong><div class="barras" aria-label="6 piezas"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="lim"><span class="lbl">Drop 01 · Edición limitada</span><strong>Solo 6 piezas · $499 c/u</strong><div class="barras" aria-label="6 piezas"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
         <div><div class="lbl" style="margin-bottom:8px" data-conta-lbl>Sale muy pronto</div><div class="conta" data-conta></div></div>
       </div>
       <div class="trust rv">
@@ -309,7 +309,7 @@ footer img{width:70px;mix-blend-mode:screen}
       <div class="shead rv"><h2>Cómo pedir</h2></div>
       <div class="pasos">
         <div class="paso rv"><span>01</span><b>Elige tu playera</b><p>Escoge el diseño y tu talla. Del Drop 01 solo hay 6 piezas.</p></div>
-        <div class="paso rv"><span>02</span><b>Apártala por WhatsApp</b><p>Toca "Apartar por WhatsApp": el mensaje ya va escrito. Se aparta con el 50% ($450).</p></div>
+        <div class="paso rv"><span>02</span><b>Apártala por WhatsApp</b><p>Toca "Apartar por WhatsApp": el mensaje ya va escrito. Se aparta con el 50% ($250).</p></div>
         <div class="paso rv"><span>03</span><b>Te confirmamos</b><p>Te pasamos los datos de pago y acordamos la entrega: gratis en Puebla o envío a todo México.</p></div>
       </div>
     </div>
@@ -320,7 +320,7 @@ footer img{width:70px;mix-blend-mode:screen}
       <div class="shead rv"><h2>Preguntas frecuentes</h2></div>
       <div class="faq rv">
         <details><summary>¿Cómo pago?</summary><p>Por transferencia o en efectivo. Si estás en Puebla, puedes pagar en efectivo el día que te la entregamos.</p></details>
-        <details><summary>¿Cómo aparto mi playera?</summary><p>Con el 50% ($450). Te la guardamos hasta una semana y liquidas el resto al recibirla.</p></details>
+        <details><summary>¿Cómo aparto mi playera?</summary><p>Con el 50% ($250). Te la guardamos hasta una semana y liquidas el resto al recibirla.</p></details>
         <details><summary>¿Cuánto cuesta el envío?</summary><p>En Puebla la entrega es gratis en un punto que acordamos. Al resto de México enviamos por Estafeta o DHL; el costo depende de tu código postal y te lo decimos antes de que pagues. Llega en 3 a 6 días hábiles.</p></details>
         <details><summary>¿Qué tallas hay?</summary><p>CH, M, G y EG. Si tienes duda, escríbenos y te ayudamos a elegir.</p></details>
         <details><summary>¿Puedo cambiarla?</summary><p>Por ser edición limitada no manejamos cambios. Por eso te ayudamos a elegir tu talla antes de apartar.</p></details>
@@ -517,11 +517,11 @@ const LANZAMIENTO=null;
 const TEES=[["Signature Blanca","Blanco","t01"],["Orbit Fig. 01","Blanco","t02"],["Orbit Mini","Blanco","t03"],["Vintage Star","Blanco","t04"],["Orbit Classic","Negro","t05"],["Ice","Negro","t06"]];
 const TT=["CH","M","G","EG"]; const tSel={};
 const tgrid=document.getElementById("tgrid");
-function waTee(i){const [n,c]=TEES[i];const s=tSel[i];return `https://wa.me/${WA}?text=${encodeURIComponent(`Hola KRYPTO, quiero apartar la playera ${n} (${c})${s?` en talla ${s}`:""} del Drop 01 ($899).`)}`;}
+function waTee(i){const [n,c]=TEES[i];const s=tSel[i];return `https://wa.me/${WA}?text=${encodeURIComponent(`Hola KRYPTO, quiero apartar la playera ${n} (${c})${s?` en talla ${s}`:""} del Drop 01 ($499).`)}`;}
 TEES.forEach(([n,c,f],i)=>{
   tgrid.insertAdjacentHTML("beforeend",`<article class="tcard rv" style="transition-delay:${i*70}ms">
     <div class="ph"><img src="img/playeras/${f}.jpg" alt="Playera Krypto ${n}, frente y espalda" loading="lazy" width="900" height="1125"></div>
-    <div class="info"><h3>${n}</h3><div class="meta"><span>${c}</span><b>$899</b></div>
+    <div class="info"><h3>${n}</h3><div class="meta"><span>${c}</span><b>$499</b></div>
       <div class="tt" role="group" aria-label="Talla de ${n}">${TT.map(s=>`<button type="button" data-ti="${i}" data-s="${s}" aria-pressed="false">${s}</button>`).join("")}</div>
       <a class="apartar" data-wa="${i}" href="${waTee(i)}" target="_blank" rel="noopener">Apartar por WhatsApp</a></div></article>`);
 });
